@@ -6,7 +6,7 @@ Tell it who will receive a dataset. It protects the data, proves the data is sti
 
 Recognised as the best solution for the TrustED PETs Transformer challenge at Since AI Hackathon 2026.
 
-### [Try the demo →](https://abdul1452.github.io/pets-transformer/)
+### [Try the demo →](https://abdul1452.github.io/pets-transformer/) · [See the pitch deck →](https://claude.ai/artifact/HZc1WT16T13Zq2gxrXscEK)
 
 > [!NOTE]
 > **The online demo is for display only.** It runs in your browser and replays four runs recorded with the real engine, so you can
@@ -186,4 +186,4 @@ The online demo was added after the event.
 
 ## Presentation
 
-The project slides are in this repository: [PETs-Transformer-Project.pptx](PETs-Transformer-Project.pptx).
+The pitch deck from the event: [PETs Transformer: Hackathon pitch](https://claude.ai/artifact/HZc1WT16T13Zq2gxrXscEK).
